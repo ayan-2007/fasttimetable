@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T14:59:20+0000",
+  "generated_at": "2026-12-01T22:19:09+0000",
   "source": "https://docs.google.com/spreadsheets/d/1fL2TWhPgbPc2d66vm_KywTpdsGBIaBLqlmz4JLPudCw/edit?usp=sharing, https://docs.google.com/spreadsheets/d/1AnFQQhv9lu4grESE2ypbDG7E1QOPGgGCRiejem5ocPw/edit?usp=sharing",
-  "count": 852,
+  "count": 853,
   "entries": [
     {
       "department": "Electrical Engineering",
@@ -2955,19 +2955,6 @@
       "school": "Engineering"
     },
     {
-      "department": "Electrical Engineering",
-      "batch_section": "EE-1B",
-      "day": "Tue",
-      "time": "08:30 - 09:50",
-      "course": "Physics for Engr. EE-B",
-      "instructor": "Dr. Mukhtar Ullah (Resch) 01 Dec, 2026",
-      "room": "B-119",
-      "type": "Lecture",
-      "semester": 1,
-      "section": "B",
-      "school": "Engineering"
-    },
-    {
       "department": "Bachelor of Business Administration",
       "batch_section": "BBA-1C (G1)",
       "day": "Tue",
@@ -5421,6 +5408,19 @@
       "room": "Comp-I",
       "type": "Lab",
       "semester": 7,
+      "section": "A",
+      "school": "Engineering"
+    },
+    {
+      "department": "Computer Engineering",
+      "batch_section": "CE-1A",
+      "day": "Wed",
+      "time": "09:55 - 11:15",
+      "course": "English Language Skills CE-A",
+      "instructor": "Ms. Hajra Khalid",
+      "room": "B-119",
+      "type": "Lecture",
+      "semester": 1,
       "section": "A",
       "school": "Engineering"
     },
@@ -10040,6 +10040,19 @@
       "school": "Management"
     },
     {
+      "department": "Computer Engineering",
+      "batch_section": "CE-5B",
+      "day": "Fri",
+      "time": "08:30 - 09:50",
+      "course": "Digital Signal Processing Lab CE-B",
+      "instructor": "Engr. Abu Bakar (Reschedule) Dec 4, 2026",
+      "room": "Koh",
+      "type": "Lab",
+      "semester": 5,
+      "section": "B",
+      "school": "Engineering"
+    },
+    {
       "department": "Bachelor of Science (Business Analytics)",
       "batch_section": "BSBA-1D",
       "day": "Fri",
@@ -10293,7 +10306,7 @@
       "time": "09:55 - 11:15",
       "course": "Engineering Drawing EE-A & EE-C",
       "instructor": "Engr. Ammar Ali (Reschedule) Dec 04, 2026",
-      "room": "Koh",
+      "room": "Comp-III",
       "type": "Lecture",
       "semester": 1,
       "section": "C",
