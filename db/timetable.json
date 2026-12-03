@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T22:19:09+0000",
+  "generated_at": "2026-12-03T03:31:10+0000",
   "source": "https://docs.google.com/spreadsheets/d/1fL2TWhPgbPc2d66vm_KywTpdsGBIaBLqlmz4JLPudCw/edit?usp=sharing, https://docs.google.com/spreadsheets/d/1AnFQQhv9lu4grESE2ypbDG7E1QOPGgGCRiejem5ocPw/edit?usp=sharing",
-  "count": 853,
+  "count": 855,
   "entries": [
     {
       "department": "Electrical Engineering",
@@ -5802,6 +5802,19 @@
       "school": "Management"
     },
     {
+      "department": "School of Engineering",
+      "batch_section": "All",
+      "day": "Wed",
+      "time": "11:25 - 12:45",
+      "course": "7",
+      "instructor": "Not assigned",
+      "room": "B-019",
+      "type": "Lecture",
+      "semester": null,
+      "section": "All",
+      "school": "Engineering"
+    },
+    {
       "department": "Computer Engineering",
       "batch_section": "CE-7C",
       "day": "Wed",
@@ -10153,6 +10166,19 @@
       "room": "B-019",
       "type": "Lecture",
       "semester": 5,
+      "section": "A",
+      "school": "Engineering"
+    },
+    {
+      "department": "Electrical Engineering",
+      "batch_section": "EE-3A",
+      "day": "Fri",
+      "time": "08:30 - 09:50",
+      "course": "Obj. Oriented Data Struct. Lab A",
+      "instructor": "Mr. M. Ammar Masood (Reschedule) Dec 04, 2026",
+      "room": "Comp-I",
+      "type": "Lab",
+      "semester": 3,
       "section": "A",
       "school": "Engineering"
     },
